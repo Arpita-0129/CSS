@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url("https://wallpapercave.com/wp/7D42mV5.jpg");
+            background-size: cover;
+        }
+        .solar-system{
+            position: relative;
+            height: 300px;
+            width: 300px;
+        }
+        .sun{
+            width: 70px;
+            height: 70px;
+            background-image: url("https://wallpaperaccess.com/full/192630.jpg");
+            background-size: cover;
+            border-radius: 50%;
+            position: absolute;
+            top:50%;
+            left:50%;
+            box-shadow: 0 0 40px goldenrod;    
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+        }
+        .orbit{
+            width: 180px;
+            height: 180px;
+            border: 2px solid white;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+            animation: spin 4s linear none infinite;
+
+        }
+        .planet{
+            width: 20px;
+            height: 20px;
+            background-image: url("https://tse2.mm.bing.net/th/id/OIP.R_YWe7o3TXm9l71FhIbodgHaEK?pid=Api&P=0&h=180");
+            background-size: cover;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+
+        }
+        .orbit2{
+            width: 300px;
+            height: 300px;
+            border: 2px solid white;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+            animation: spin2 6s linear none infinite;
+        }
+        .venus{
+            width: 25px;
+            height: 25px;
+            background-image: url("http://cmns.umd.edu/sites/default/files/images/news/venus_thumb.jpg");
+            background-size: cover ;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+        }
+        .orbit3{
+            height: 400px;
+            width: 400px;
+            border: 2px solid white;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+            animation: spin3 60s 1s infinite;
+           
+        }
+        .earth{
+            height: 35px;
+            width: 35px;
+            background-image: url("https://tse2.mm.bing.net/th/id/OIP.2XIqcOXj12DnYp4vePceUwHaHa?pid=Api&P=0&h=180");
+            background-size: cover;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+
+        }
+        .orbit4{
+            height: 500px;
+            width: 500px;
+            border: 2px solid white;
+            border-radius: 50%;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            top: 50%;
+            bottom: 50%;
+            top: 50%;
+            left: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: spin4 300s linear 2s infinite;
+
+        }
+        .mars{
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            background-image: url("https://ichef.bbci.co.uk/images/ic/1200x675/p01gl9tc.jpg");
+            background-size: cover;
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%,-50%);
+
+        }
+        .orbit5 {
+            height: 600px;
+            width: 600px;
+            border-radius: 50%;
+            border: 2px solid white;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+            animation: spin5 100s linear infinite;
+
+        }
+
+        .jupiter{
+            height: 45px;
+            width: 45px;
+            border-radius: 50%;
+            background-image: url("https://tse3.mm.bing.net/th/id/OIP.6LPK3YgfGmgKvmRSmsSh6wHaHa?pid=Api&P=0&h=180");
+            background-size: cover;
+            top: 50%;
+            left: 100%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%,-50%);
+        }
+        
+        @keyframes spin {
+        100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+        }
+            
+        }
+        @keyframes spin2 {
+        100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+        }
+            
+        }
+        @keyframes spin3 {
+        100% {
+        transform: translate(-50%,-50%) rotate(360deg);
+        }
+            
+        }
+        @keyframes spin4 {
+        100% {
+        transform: translate(-50%,-50%) rotate(360deg);
+        }
+            
+        }
+        @keyframes spin5 {
+         100% {
+        transform: translate(-50%,-50%) rotate(360deg);
+        }
+          
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="solar-system">
+        <div class="sun"></div>
+        <div class="orbit">
+        <div class="planet"></div>
+        <div class="orbit2">
+            <div class="venus"></div>
+            <div class="orbit3">
+                <div class="earth"></div>
+                <div class="orbit4">
+                    <div class="mars"></div>
+                    <div class="orbit5">
+                        <div class="jupiter"></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
